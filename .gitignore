@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# 素材与产出（含真实人员数据/照片，切勿提交）
+*.xlsx
+*.xls
+images/
+H5交付包/
+promotion_data.js
